@@ -4,7 +4,7 @@ Sourced dataset of new retail openings and development projects in Washington DC
 
 **Browse the tracker:** [apexbrokerai.com/dmv-retail-openings-development-tracker](https://apexbrokerai.com/dmv-retail-openings-development-tracker/)
 
-- 112 entries, last checked 2026-12-16
+- 128 entries, last checked 2026-12-17
 - Every row cites the public source it came from (`cite`, `url`)
 - File: [`dmv-retail-openings-development.csv`](dmv-retail-openings-development.csv)
 
