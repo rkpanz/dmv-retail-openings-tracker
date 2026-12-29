@@ -2,7 +2,7 @@
 
 Sourced dataset of new retail openings and development projects in Washington DC, Northern Virginia and suburban Maryland. Updated weekly.
 
-**Browse the tracker:** [apexbrokerai.com/dmv-retail-openings-development-tracker](https://apexbrokerai.com/dmv-retail-openings-development-tracker/)
+**Browse the tracker:** [dmvlandandcre.com/dmv-retail-openings-development-tracker](https://dmvlandandcre.com/dmv-retail-openings-development-tracker/)
 
 - 199 entries, last checked 2026-12-28
 - Every row cites the public source it came from (`cite`, `url`)
@@ -19,4 +19,4 @@ Sourced dataset of new retail openings and development projects in Washington DC
 
 Entries reflect what the cited source reported when checked; plans and dates change. Confirm with the source before relying on a row.
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit and link to https://apexbrokerai.com/dmv-retail-openings-development-tracker/
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit and link to https://dmvlandandcre.com/dmv-retail-openings-development-tracker/
